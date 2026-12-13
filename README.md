@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Hi, I'm Ayman Al-Asri 👋
 
 **IT Specialist & Network Engineer** based in Sana'a, Yemen, building toward **Backend Development with ASP.NET Core**.
@@ -63,3 +64,6 @@ A web platform developed to support library software services and digital access
 ---
 
 ⭐ *Consistent building, clean code, and practical problem-solving.*
+=======
+# profiles
+>>>>>>> e7bf928b1b7081743393768b553f100840b45657

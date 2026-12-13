@@ -1,0 +1,14 @@
+# Robots.txt for Ayman Al-Asri Portfolio
+# This file tells search engines which pages to crawl
+
+User-agent: *
+Allow: /
+
+# Sitemap location
+Sitemap: https://aymanalasri.com/sitemap.xml
+
+# Disallow crawling of specific files (if any)
+# Disallow: /private/
+
+# Crawl-delay (optional, helps prevent server overload)
+# Crawl-delay: 1
